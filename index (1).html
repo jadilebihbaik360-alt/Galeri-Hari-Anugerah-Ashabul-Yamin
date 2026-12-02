@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0b">
+<meta name="referrer" content="no-referrer">
+<title>Hari Anugerah Ashabul Yamin 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: editorial, sunyi, mewah — macam album perkahwinan studio
+   IDEA: buku foto berkulit hitam dengan cetakan emas
+   PICTURE: tiga cetakan gambar sebenar disusun seperti di atas meja, kemudian dinding gambar masonry
+   COLOUR and TYPE: hitam hangat #0d0c0b, gading #f3ede2, emas #c9a45c; Cormorant Garamond + Manrope
+   LAYOUT: header nipis, hero penuh skrin, bab gambar, lightbox gelap dengan butang muat turun */
+:root{--bg:#0d0c0b;--bg2:#161412;--ink:#f3ede2;--soft:#a79f92;--gold:#c9a45c;--line:#2a2622}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+header.top{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:12px;padding:14px max(5vw,16px);padding-top:max(14px,env(safe-area-inset-top));transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.top.solid{background:rgba(13,12,11,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:var(--line)}
+.brand{flex:1;font-size:13px;color:var(--soft);letter-spacing:.04em}
+.brand b{color:var(--ink);font-weight:600}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(201,164,92,.55);color:var(--ink);font-weight:500;font-size:14px;background:rgba(201,164,92,.08);cursor:pointer;white-space:nowrap}
+.pill.solid{background:var(--gold);color:#17120a;border-color:var(--gold)}
+.pill svg{width:16px;height:16px;flex:none}
+.hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,72px);padding:110px max(6vw,18px) 60px;max-width:1320px;margin:0 auto}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:500;letter-spacing:.06em}
+h1{font:500 clamp(44px,7.4vw,92px)/.98 "Cormorant Garamond",serif;margin:16px 0 22px;text-wrap:balance}
+h1 i{color:var(--gold);font-weight:500}
+.lede{color:var(--soft);font-size:17px;max-width:440px;margin:0 0 30px}
+.meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:var(--soft);font-size:13px}
+.meta b{display:block;color:var(--ink);font:500 30px/1 "Cormorant Garamond",serif;margin-bottom:4px}
+.prints{position:relative;height:min(78vh,620px)}
+.prints figure{position:absolute;margin:0;background:#f3ede2;padding:8px 8px 34px;box-shadow:0 30px 60px rgba(0,0,0,.55);transition:transform .6s}
+.prints img{display:block;width:100%;height:100%;object-fit:cover;background:#2a2622}
+.p1{width:58%;height:62%;left:4%;top:4%;transform:rotate(-5deg)}
+.p2{width:52%;height:52%;right:2%;top:18%;transform:rotate(4deg);z-index:2}
+.p3{width:50%;height:46%;left:20%;bottom:0;transform:rotate(-1.5deg);z-index:3}
+.prints figcaption{position:absolute;left:12px;bottom:8px;font:italic 500 15px "Cormorant Garamond",serif;color:#5c5246}
+.scroll-cue{display:block;text-align:center;color:var(--soft);font-size:12px;letter-spacing:.08em;padding-bottom:28px}
+.scroll-cue span{display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.divider{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:11px;padding:10px 0}
+.intro{max-width:720px;margin:0 auto;text-align:center;padding:40px 20px 30px}
+.intro h2{font:500 clamp(30px,4.6vw,46px)/1.1 "Cormorant Garamond",serif;margin:12px 0}
+.intro p{color:var(--soft);margin:0}
+.wall{max-width:1320px;margin:0 auto;padding:10px max(3vw,8px) 30px;columns:2 170px;column-gap:8px}
+@media(min-width:760px){.wall{columns:3 240px;column-gap:12px}}
+@media(min-width:1200px){.wall{columns:4 260px}}
+.ph{position:relative;display:block;width:100%;margin:0 0 8px;break-inside:avoid;border:0;padding:0;background:var(--bg2);cursor:zoom-in;overflow:hidden;border-radius:3px;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+@media(min-width:760px){.ph{margin-bottom:12px}}
+.ph.in{opacity:1;transform:none}
+.ph img{display:block;width:100%;height:auto;min-height:120px;transition:transform .8s,filter .5s}
+.ph:hover img{transform:scale(1.035)}
+.ph .tag{position:absolute;left:8px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:99px;opacity:0;transition:opacity .3s}
+.ph:hover .tag{opacity:1}
+.loadmore{text-align:center;padding:10px 0 60px}
+.dlband{border-top:1px solid var(--line);background:var(--bg2);padding:clamp(48px,8vw,96px) 20px;text-align:center}
+.dlband h2{font:500 clamp(32px,5vw,54px)/1.05 "Cormorant Garamond",serif;margin:14px 0}
+.dlband h2 i{color:var(--gold)}
+.dlband p{color:var(--soft);max-width:460px;margin:0 auto 28px}
+.dlband .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.chips{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--soft);font-size:13px}
+.chips span::before{content:"◆";color:var(--gold);font-size:8px;margin-right:8px;vertical-align:2px}
+footer{text-align:center;color:var(--soft);font-size:13px;padding:30px 16px max(30px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+footer b{color:var(--ink);font:italic 500 18px "Cormorant Garamond",serif;display:block;margin-bottom:4px}
+.lb{position:fixed;inset:0;z-index:30;background:rgba(8,7,6,.97);display:none;flex-direction:column}
+.lb.on{display:flex;animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+.lb .bar{display:flex;align-items:center;gap:10px;padding:12px 14px;padding-top:max(12px,env(safe-area-inset-top))}
+.lb .cnt{flex:1;color:var(--soft);font-size:13px}
+.ic{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:20px}
+.stage{flex:1;position:relative;display:grid;place-items:center;padding:0 8px;touch-action:pan-y}
+.stage img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.stage .ic{position:absolute;top:50%;transform:translateY(-50%);background:rgba(13,12,11,.6)}
+.pv{left:12px}.nx{right:12px}
+@media(max-width:600px){.stage .ic{display:none}}
+.lb .foot{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 14px max(16px,env(safe-area-inset-bottom))}
+.lb .foot small{color:var(--soft);font-size:12px;text-align:center}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:820px){
+ .hero{grid-template-columns:minmax(0,1fr);padding-top:96px;text-align:center;gap:28px}
+ .lede{margin-inline:auto}.meta{justify-content:center}
+ .prints{height:min(50vh,380px);order:-1;width:min(100%,440px);margin:0 auto}
+ .brand span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.ph{opacity:1;transform:none;transition:none}.scroll-cue span{animation:none}.ph img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+<div class="brand"><b>Ashabul Yamin</b><span> · Hari Anugerah 2026</span></div>
+<a class="pill" href="#muat-turun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Muat turun semua</a>
+</header>
+
+<section class="hero">
+<div>
+<div class="eyebrow">Majlis Anugerah Kecemerlangan &amp; Apresiasi · 2026</div>
+<h1>Hari Anugerah <i>Ashabul Yamin</i></h1>
+<p class="lede">Kenangan anak-anak melangkah ke pentas, untuk disimpan dan diulang tatap. Pilih gambar kegemaran dan muat turun dalam kualiti asal.</p>
+<a class="pill solid" href="#galeri">Lihat galeri</a>
+<div class="meta"><div><b id="n1">421</b>gambar</div><div><b>HD</b>kualiti asal</div><div><b>Percuma</b>muat turun</div></div>
+</div>
+<div class="prints" id="prints" aria-hidden="true"></div>
+</section>
+<a class="scroll-cue" href="#galeri">Tatal ke bawah<span></span></a>
+
+<section class="intro" id="galeri">
+<div class="divider">◆ ◆ ◆</div>
+<h2>Detik yang tidak akan berulang</h2>
+<p>Tekan mana-mana gambar untuk lihat lebih besar dan muat turun.</p>
+</section>
+
+<main class="wall" id="wall"></main>
+<div class="loadmore"><button class="pill" id="more" type="button">Lihat lagi gambar</button></div>
+
+<section class="dlband" id="muat-turun">
+<div class="divider">◆ ◆ ◆</div>
+<h2>Muat turun <i>semua</i> gambar</h2>
+<p>Semua gambar dalam resolusi penuh, tanpa dimampatkan. Sesuai untuk dicetak dan dibingkaikan.</p>
+<div class="row">
+<a class="pill solid" href="https://drive.google.com/drive/folders/1H6dqxoR6RqzIDfNC0ElXU5tUStVw6F6f" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Buka folder penuh</a>
+</div>
+<div class="chips"><span id="n2">421 gambar</span><span>Kualiti asal HD</span><span>Percuma</span></div>
+</section>
+
+<footer><b>Pusat Pengajian Ashabul Yamin</b>Terima kasih kerana meraikan kejayaan anak-anak bersama kami.</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Paparan gambar">
+<div class="bar"><span class="cnt" id="cnt"></span><button class="ic" id="x" type="button" aria-label="Tutup">✕</button></div>
+<div class="stage" id="stage"><img id="big" alt="">
+<button class="ic pv" id="pv" type="button" aria-label="Sebelum">‹</button><button class="ic nx" id="nx" type="button" aria-label="Seterusnya">›</button></div>
+<div class="foot"><a class="pill solid" id="dl" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Muat turun asal</a>
+<small>Leret kiri / kanan untuk tukar gambar · Kualiti asal HD</small></div>
+</div>
+
+<script>
+{
+const IDS=["1sX_1FuxGRGa2EHy35Pg_1P4ObJ1kJ8VW","17T8KcWMVP0V6O3CyI3hZuVtwtRPyEvPq","10jrVANSmaYI0fS2sYLIvFx3yQRGfhHXl","1vQ3dLW5OrDADrtpL5xReV19Oam6TiVv5","19OfMPum4TpJ3LXH6pluNcYUyu7jcPBhq","19Jf37a89xpQUkVG24vWuCMPwztu47x9X","1K8IAW0uTmVb5PLhp8kt_2EyB1ozT0XCz","1iDJf5Gs_z8krteBNjDHaC1xBfULgfWZd","12JACD3D39pFtyLChL6ACYa0rvtVG7Y3a","1RrEHOw4837ong24fB41-hV6ItYBl4RO6","1vRvzs_8RbvVgO-y3dEOfobznALT-OJnl","1UFJ1t2_22sJfbzZVAqkVKqFzJ7exnTmp","1wyzI5E4YJjmH8K_NO0Uk8g8OKDQQ5lOF","1IwCiJJVGjXllGMTK56ORsGnKn3QcnOqJ","1OII8VhvpfFhVzIC-9xOolnYa8JFMWTd1","1QxSBT8_70WpFbEIkcebr99ZIF-zCD75z","1L2dsFI5OAqq52rwDwG3uNeKvXm0JtM8c","1_uWzABPFkGowUD2Vrj04YiJCKGrDG4T5","12UCfRl5sTkMaN6gaLN8Gsg7PE4u-SV1N","1Hc1eMPVUNtDiT4KvQ_8e4lqGFDajT2r3","1XWYwR1JTHCc45KutUVWzjdC1E7inlD2x","1njPvBV6ag053jmf1sn-NbYDLzoPNMXaw","1wynMGgesG4UZlGU35KouCkrwu1I0HeUU","1bmVa6qgs4J0gm-zT0uPb5ZFOdJOF0lDb","1GFJrM6pfJQ7tZOUxS_BSNwei2xNqKb0W","1tr9g4kk6wuhygi8OtaFX0V20HzAUzMQZ","1noC2YhQQhlZnF_fNjt5c9kwAOY9bkI77","17s3BTCSYswSGRKv33o-r3cLGVfuI42LN","1Wk3K7G1PzYRxh_9CN8K-gjawTXnp8Iwh","1t8lZI1hhf24SFwWQqVrD5GKy_D-7zA57","1nwsaebd7MVLnZz1nkdwhQdipbzMKHaEs","1mafIcdagis0oFVozRm_6oxmHek8Hf0F2","1taeRW3hh47j_tL8rK9t-jeTPZfzK8atn","1ruzku1sXp4kKAlKqb_3R9rBPbb4wIspY","1nvjRC5gDFqE2Ov7UNzs2ARnD7K4Ck3T_","1rQGCLtVR1L_EGdDk8ESXV9A9rPjtFCfv","1siFEyGKmAkb83qLlK4vWMBk-FelFWiuN","1uSIlHitk-zk5MBpmtXPwfh8fsyMrFT6i","1SbfJYIva2z4rqXo5nmTg1OYEdmaznLxL","1vaGhJ0Lb3MtwUVTOVG0_2PruDbzRzPKa","1ZNGi4uF9UzPIgpZd36dAABYBDgjO1X91","1jcLTJkfemEc7Hdys_J6_O0GacF4f-n2m","1mjl-cNy4YXeaKBTZ7Q-2RDHhn8d6y-fE","1j64OgFDDP8qJhnln-JewBl-Yf6qdxnGw","1qzxNpYfiVCmATnfWrwm84AmLbj13vw7z","1jQcvsM63S-gebjyvtxrgktzOD95ZGXbN","1kRPbBV7VAagraZ-6BS2mx8DE0fcGq06Z","1trdLz3b4YBvXnOwMHF0K7w3phfZbMK0g","1KqdjJSufQt-uGiFz3Yfq9-oO8wnotQ27","1tGlyWZVWmH1r6KlK4bd0rUtTEAsP_Vej","1Be1q9NAF7Q6wjSRI9kjPRyYU5-uSxsGa","1M0NSpgzJePquJMaUM4eJPdXGoKoxsitQ","1Ebb7bGt85dkPKfttgD8Y755E5J1tbpQf","1kdaiinZtgzgtzbqG-TyQ4qqmF-qM29PX","18l0G1FNtLwvQooHFP7btOqfCof7pU1M-","1-ctFlvId_5BsPflH82cvPLf4WfYtx4qA","1dOOVQ_T4wB8xNl1tYDKOncWft6Wz8eRt","1OH_KWj2OmSHL0BjzXcis8OadhhkQCu77","1y-PRxyFS69aznnahSFm19K1aNg6Cimj8","1BkFbglI1Qw9cWfL4DItnQwNZ0GI9d8Ui","1_diO2DGkkGvwQusISLKFN1NldP7phyJ9","1kBctVnfUaRAuKf8EK_bn06GowrE8cGIO","1OBfxDCmw9-4cdKTzuVhNiby_bt0VpDCU","1dRpAMUGw3cHyHQ_c5VihX5MKyyWkrzAb","1Dd1rcHRfPaHBkAib13ABHCOaTe7fITmX","19FOZ1ELmbq16XV0xnfWMuj28PzXn3JJW","14Run5wNkJ91fb6M6_bXSE38nT52ro30U","1ZX7ePYiBc8wZOGvCcsKOErkvonlcR54q","1CALmpRnMeDNuTydFsLYPZgqWqoEwQcjZ","1iTiH27KsKH-FsbFJA0uzuuVkqhZzlrPL","1kcZk1yD_X5RHdbSTreJfhipGSWgvl-gE","1a5S7IjRdMUYjD711gBY6rM3m8Vfvqbvm","1HFN7R2M0RSzuuIOLKeY7ZTySkg8Tx4sV","1C4Okm0m9XETNYPSLfKRCzUxkhL5fXqac","1lXdS55wqzA3vdv-867HAhqSRxPNDdp_n","1eFuTstQ4KQFhBGOX0nrx0tjo3c1UVTVf","1e783vYMVxkiXvrpbupNEDXVAH0XooQTB","1XbOXJyaW6gWvcGTT2C9SFu5N9t5KbB21","1d_CsM7Ome-bKSGxSXA4d0_uOgR2M8iyB","19QNE-zIopm4FgGdkz05_bSoCkBGCQxYd","1VfhaONy5kRsvdITyva5CLZqfcR37-zUo","1uCB7xm7iz-NKO6twuSKrMrMTypPcFwzn","1lfDp1Mj2xXDVVkqHBS-5oHpRjE7kirSl","1wTZp7jrEhMvqlWvpC1SM0DVPQ_HAQLMG","1glMiZgEtLVdqjzhzCY5KaZAt7sPUlfCh","1BOXS5yoLLVIDaXbcx_Jcchpob_Y70WpU","17m_VnHVOCXouZKYrIkrMu5b22rUUEvGK","1f8wXdRdzhJ1vLi9K8wY5xFg13R_rPEHj","1HF3aBFX_okwI4E5ymltn-oQgx-iRwKpS","1J4i9VnAxAhPk2zEc9QrE5ttHLNQWI6i6","12V6yC12wxNRfLV07V9GldNBubuBWev82","19pX32fGY49WAaWDD4hHLB4aIGj8p_CRg","1f33y-6gxBLw6Ouj7PiMvysqkT4APQ-mK","1st7HRgBiYwA82Lqb8R2OA9TZb0Tz_slg","1D-XPk0GgC0vfeoXyeWDKweLH-p1UmvpK","1K3HiPQSpP6kdD86er3I5us0a43osuE6p","1so8fvzhletsTWXorrrEw_xQepJvQ5zfr","1k-plWI_9eLaYmbryIIYKX3aE6qK_DlTj","19QplBea0cfeQCdd-ed2XV4dTXeTxbB5P","1OiROjhecspEMf3rWTWhFjHbiEswi-wsB","18aMaIx7iXNrTtVNeshbAGwfHoTnUhyc_","1eg9toW3ph-J20CGjuNby8dQa9zBAuPKd","1HL5mLzRKXgIG6eloDAhAPqfrdiEapZkr","1Yqiv2tDREVlFTI9Db1LYL-c4c39AIGEe","1K5Nz88_ptIedPOJm-iMO1GPsjd4JZVAe","1hNPHqvWnJ3wA3UnmuRHDFdbGp7eLtbKu","1KQHK95KQtXBrXK6vINEQG27qrau9_4Te","17Zgm7moDpZ49B57lTSEZO33JttJVhN3-","1fRjQNLTG7JI7i38qOAYPZ3Ild7-HuGJp","1bO1uZ3kT_EMfo7A_8UZ57MFf3EkLgI1w","10QL6TYLINBIH3bQuezG2awLuf7AyOeO9","1fY70L5zcx6H7ac_t9e04YC2DKRcziU10","1Uu3qgbR6itvs5Nrsl4SIQRo4otaPCvMQ","12s-cqNXoN2LYzLsvAKPCt0Fu2Jm9tt5j","1Bu0d_fRP_lbuFBYkQQZnBT9wjFv51hu6","1Tkq3-4xEsHOWsrImVDeQfNbwndSbO_lS","1Smjv60CqrwpG-I_kvwItJeakWdmsp5rL","1WPb4CFpmPoGUElX_FIY_UVufVlCDbKFC","10m10xRWUih7uISSCRC4qzygo7z29G--2","1PH8Uzbpz6EnZye5Y_smhm0xvGmydsQtM","1W7zslbIiIo-gKOQThrDghceVLFOxaVCN","1gZT89tQk-XJziH3xRPYt7CZd4dx2R-V9","1MezNNF8qk3N_rK30tjkLxibvn5oVNVr9","1ZFXyku03SxkIxVh3lpeiFQI2Q1Le2Mqi","1v6a5NQhYtJolC9A7psLtxXCqkSLbGK0H","1APG1vEKZLQMDwqTTBiClJ41hirE7GtRu","1_c-pMb9TzegCexIfvfmR-yO_BqGvYj3Z","1LLrYTa8zfqMbo-oMFfD3bfAIRwiAy4wp","13PqkCyPWi6BUUmV8v8zGG-c35HIfLrsP","1w-6APjznzMAPGEpNV6a7SDPRvEhh7kra","1HVC4ErPxnBInC9Q2nBi0aFq6e3TuHVhY","1XsVR1SchxkCO6QbSGwCekXOrjSEa5yVi","1OPuhRfGSa55SGdkNd1Jd6tO9GRMvj6np","1JPu0-6bxy_GWlJQCI5FGuV97SQW9vc6h","1c4XUymfs6xrNWrViEDaYGiTkD_x9WDq_","1ujzXi0TAneeumIyYBqY8JmTyp_e4csZJ","1DAhi7X7Ri2uuZuSWMI8u_YYw3pO0RST6","1pEAcSX3z0CQMvASj9SwYV67INX1U1rX6","1-Pl9FsMQZJHondR7l9JRhJw37Yngs3Wi","17gTlleajWeDQ56N4jtVWUKOQGDHfmc_W","1ZyfwtS-wrJaFBy49e_6f7I-4CuwBxCe2","13f1mVQNrOh-AqWiJxyQVubRA1apnmG4R","15kTSgfmYBwChTVwUfeQrLEyo1oDDii5J","1x8uiOQBeHAer8sjrLLWTf8fhuGsT_VA4","1qAGfrzGEOHLw0HzWk-RpXxOCM_q8HnO_","13PmXu0CsV9gogXE2lK8jFYnZ-KRVOBhd","1lgw-hYZ6oqH5Shz6VnRQ1QE0vhhjLI2_","1aMztDEGj2A5R76mCXcHI5d8k-6sykGbE","1pFWZRIAWulEU7cJNYCL5c60VS-Hrgn6K","1xaKg86K82c69HkihnHJZV70dJLs00BDS","1cR3BrRddaeRBJQ960nXupII6DZYPPmCd","1kXfrwsffhoHqU4ru3KUvl0wF9LDqADMN","1edxSLjgiqVwo_O8ackuRDN4nHkf2wkbN","1_It49dE5BBGwVwR7VYBSZ-folXE8o3F5","1w2_C0PCP_f0XZVxfiOHHIEJETMXifqpy","1ZFBvW7yzDmTp08XbTOgpgFHGYTpsSP7i","1CSmpdKT9pzkG45hsTg1OAa5L30CkM7Ho","1xyBf3MB5mp8_VdXZRFGEelqRvTHO50J9","1cS10oSjTAjOQgv8QEJQTTW2Lt_JAYM__","1P-LbiJ5F3ouqx7BDQnSjcpoy54VMG2Db","1M4ORhSXonGM0Wh6eiq4VCGWpFNyn-V5z","1VvK1mTDAX2Kar9dzxOwEZ1IxvdUIRQvc","1itICcIxYOR5rCx3iHE8D9GCcBFbL4rPl","1PK_Wd8OoRSq1_wKiWlqFoDgnuGJvC2_D","1zfNkTygZTQJT0_zoKtiVvYynnKhTd201","1m75pfF5DveSNdPlsBMuW1Vn5w1DNsfc2","1dtGlWNRLhtooTdthtoODqQkYVCKX4YDQ","11yY9WHcSgC6cB8EwCvwaA8Ec8Qh_X8oH","1ipnz5QOiaWHRy3CNQIR6yfyy_Vt_6PJ9","1VVZKH_oIH0jVhaaGUU0Y-6NqgkK3lQ9o","15yF0x9_4ftpZwdsg7yovmAIYz6cZUCuR","1oyEFt-x6bJZ8P-GoSkV3-ztrZpB2iFt1","1LBv-sy8HDa0XbWIfcSiXEjILGUrULjGc","1engtcBKis6T1fTtzOjh9ybCsf98kgBw1","1f8Xn4SyC_M0EKEbLb4TQEJZEjPPap7SL","1sOHvzUQ6VASKQXFhl_fqwADsk7FGiUzE","1cCnGGhW-0DvW08BvNml0YbnSqg8xYhVC","1LrRRSzbJWFIeddZC05MWTaRplpG2avdK","1aXDBBcPRyUr8Nux8fN_BI1POt4MjMAK9","1PHbHmUYKjrgv6s5stKR-zIaoaI7CmRdg","1S4GWg5Y7wDy8OgEIy7gjV4RgObAOMcoP","1lOMXnqiVP_twmcdCtw06UsucIjLjaRgL","1m6zkX6RD166NfV0YmVzK6C5k1AVoUJN3","1g_2YllqFCRLEIW8c43-EckPSZRffbR-c","1BgtDNy5gA6aubNA1fki7TlhEjWZxGhZn","1o24VrJAu33dDdkf8hXBDvHhfiliq12G5","1DKg2Ls_-DEPSsm7oJShXGZooqcs4AXDI","1lVxMHuuZPOvGLvNud6GPlOEJkH2FizSd","1lJ2p8KNU2dYOs2bbriKmg-Je4m9725_-","1OHYWzygMIaaDq1QyXTWk0BhOZeLipGOB","1w3V8euTtjdn6Z2UF407E3cH-knOTF7ys","1RnWSDq1IvrSnTccXJvMggLDQwusAk5La","1DpHeFw9bS0lkCjoR6_JQFJaSmrMoyFXK","1sjwe3eW8zloszuzDD1yvBXTGQf0U-Fhz","1liL94crn1gMPkf1r1pGJiyZkaGTmQDX-","1etg1dsS_sZfbjzc3n7V12hcoTfPN7BBN","1sWdQSlGa1s_jD6ERrN3uXYrQdR9BPRFj","1qzlcIa7kmZwhSQBuW-Afdl3bEH1onXz4","19ro5Pel7yGycEiQo-ycOvcdsWba7zVh7","1e5XV-YcWytF4wa4SVPr_qC6ODVepsI_C","1-G9DZ2NgixC571Hfj77naPsUae6Smjbk","15Zi9e5I72ppzQLrr9V4ybtrNGrR7rn3z","1IZZMb0AAznWDF07GygsySz1_x3MmuzTC","1O8VL3-wwDJCa8nPstyy17rHjtpTxzE6X","1-0UH2g3q1DN7b02XKbOreWbMo8U3-dQs","1WiI-Oa6W2d06qZJM4dXBajpI67i1G0tR","1Zf4FaDZITETHNTr3zG7g2XE3S3wEAzqJ","1PbbGQ4rNwza2cngDZvK9SevbHqjJaQZH","1Jyzw4AjQ2i67dLfd3uGLS1KvpWzw01yB","1-t-QIsUc44FgDQP4UQsU1S35DR2exJON","1ZDv9jPALhlaXC0J6-5cBOyqCf002L30i","1UidH5IyavcFiIWXx4nIsWMYqarW5I4Wx","1EzKYekOy7w9eI0SzYhepyFoJid44R7J1","1OhAH5biq9w1tpIMNqu7uS3djrgzcXQGO","1EBCVMOqNfmfawEkB89bCzysU6wQTrOtp","1nsmisCJE7su9Bp3nFZ2ITpcbg0RWT9rv","1Wao29OKvVO42i-iEo-s0XmVan9vIZ7JG","1g1XFGcGGmWlN9qlZSp3NXJIbh7TK1-vZ","1GScUpbLCwzab-6s-2n2n7z9JIl9UUaaY","1G_lORDxPpb2aqtJYLAEEUcfQv9bn7GEM","1KQnmuotLhkA6_hc-5jdoCb6_asKEpiYa","1_5bGyaZ5jzVmxfLRxpfGyMZMi0Uj67Gy","1rKOqEfegQygwab-lGrpfFoiH1uDKak8K","1lbMCAS3qK68vNZNxOS9lzQs_e38SqkHS","1VbAWECYHgrWA1KWr-zQvXYNWbcPRvLj9","1iDwkemojpyXs5-uJBhmJaOJn4pXmRGLO","1PmysKy_ODl9u1b7d0DBxMWJ9W-oxHKc2","1tY9hnqttwWtXu-hSvjr_vrcxHSMz1tV-","1WEFEuXG6n39AkO2xgCEZb5vfKmxjpB_1","1dk0A2hG2rQ7QhMmSfOt4PHOy424ms_oH","1418vEifZ6ypD7065rvtqTMAflcX6rrAt","1k1_c-XeGYTKvG-uw4oo1B460R8K3Iv3o","1_lPZAYA0Y6lKAQFQn25_bo4KFuH2MYNj","1906PqZLyW3fOdt077K25-nvvL7kEqCHW","1kRvCRVc3jSQqPQPsKRRRFhmZD07N8AOd","1lmMP6s_lNOhVRy6UevJt6p2XA4NpCP7I","1sjnp7Tt9i5P8D5BlGNf_rluoTwbmAuUy","18JgvWXCi2YzHAV9xe3JK_r2QFbE5CIVS","1Nnk5_HzWDXvyXKyGV_x2ZoDt9h2HoRT-","1kVIGU5Cm4YZz5AXDmbtoqWbfR4hHkG5N","146-d_uMbIkpxKp2MqqDZIoHFMwdHmyqA","1kxR9IZtZDnCRKYHyQtzarC2dTulZvBmp","1TEO_F7rJPTP13yGSIlYcyEdHH_MSysVI","1jMHwxFrWY4vTXWMKiXKnwYXFTIgH5Pvo","1QXy-PM1uPZXyVjNCsf1lWM1GDN5GhSRY","181bQYNFmLwChTvoYxlqY9uZuR4IeFUFp","1ZYTR_miF8b5E2dTK5xc8aOmJCskeuiTT","1hqBUWyfsuGyHs3B9cugR57KuJx_WxcYo","1o99IxwEHADw_U1504l-93DJ-ySlb4JXf","1U4xvg1i3JwamQKx1W3jXaPfpfj3UlRBp","1MkrScZFQa2QPsexe8fI0mvzRNF4uw6yC","1fXqq-ATsM6vpKR5UcrAf9GlMi19jx1N5","1ng-UCMHR6yVHhkTayEzpRDzk30uQcUwt","1Qq9KzSmIGkuKhiI38gGUFwodKDqjuOxH","1OxtGUdOkHsCq7zdZQaSqI04e50I5Dut-","1k4HqvFRPEJ4S0CqRMbvC1hTQKZPqGnol","1Qywzd4Td85xbg-jRoU9xLU-03j9ZsoMH","11qBj1vMUxRQMg71z_ft8Iu85sfYLAhxr","1ldmgFUyeFGlkpZMr2YoKLuloBqnmM8no","10xsj4mmfWQlobPCbHhi1CByzGdE5EBx3","1dACVS5H3kc-PCj5IHQqlEUW_SYOsclqZ","1N2lSqQtHQIQOFyR5znbjqwm_BkkYuguj","1ozV0Isjc_H7NJof-mKFaqoofy6gKVlg1","13SDx41dDiODW-4ned8YkRq3eIbSK_z-h","10I3PauFWRtz1tDVs4weXMKPJ90OCV_MC","1TdMXGgMTdB6Urrkk_Yb2gkpT_VbMfkvr","1jksPLLqoOfoYrpJvGWzTTshvAtw7rKcP","1LpyCla_lM0ZeRBe-BqYoL7HSIKJCyUBx","1qii68BNVDWHI3sMWqOALmoZ4ZNZX7ReY","1oJNCv7ZZDdP72DG8vzEg51gugZrO2V4L","1K7a1j0Xh0e_iTsjHu2Pfb0MkvJUr1ZAY","12d54LZjiXoAAJkl4Yu49KsZ8fEJjvbNn","13wszHOuvHILh1fcKZTs0jL8tOXW_OAUh","1RFOYMe3vlLMu1yxEVN-Ig_KEEOL1CUKi","1fGUYXsLKR-m_DoKAWRwE5d_eNjMnks8a","14ESm8ABQP_feDbKPdAKnE0QH1g93qIKU","1d3rNHFVrohC6wx36vbtSUkZITa4EqQQn","1hOhExbJzohRCsHNluffhVOQw9v2JGsP2","1F9JPK9RoyqS-RCGqA_ZIVIIUKKaPrZtp","1YP5LvIf5_ozqG5p1J20oTr3XDAkAuIuH","1VR1NBbZDq_sIMQEFERG53K0gAU0PWiyx","1_jMNVvNpMMuTIr886uutnZyze30QpOnR","1nTPF-2rx0oqDJVT2Tr8dCn1fZ2W42B9Z","1_WhADVieva1YjQqMUFlaDp0ZOhneEhQ_","1wl84fQCrjtH9MlPA4eWpoaIorMvUrwGV","1pKDX1NHl3qdJdt5mykuTtcFpmRepIN7l","1VhvuQD_jRtr4NKYIOqyzqJXMiJXDL9HS","1EaJSWzohIL9swguFTIW2HgGcGsbwVaUI","1VNN_K8Goe1BooRemyBQeaxhT-bsmOjRX","1pucfQfXA0caPGHbSwV_TtQ-eB4bZnEUt","1BJOeLxcEuhaeOHhEK5uCk-3UylePokAY","14QYKyI9fR2dec5nMT8k_3f6X4xaeaJj6","1vSKKwlzL3nMqCm7e9cLwPHbVNmEGVS4Q","1j59cHQ72lj328Pz_pYAWYo9SMX4o0FQR","1h8spgrHaegaq7SWgzYVksGTGPqHsBAhL","1N5903kWc25qRHK4fZWgtRQFuiHMPmfkr","1T7w_i6_6nxrJ6EJgAdEzNZzqCCvASN40","1PsiHvqWqnnbdhKEbkcS1DuaD69tw-5yF","1sDi50BAHHtI0EjS-e89LucYAyGTo6xN0","15K41eOZjjsNjvP0xCr-cTN7xTkM8Nje2","18_aPa5czxmYtE2RIiwFNlJUB7xXggcn2","1gZxWm0RSWAhW_pC3y1TJVE0T7OIoccMI","1zUGZpqftrPk3vqSUfjb0GLLWq9dNi9Vg","1nonktUwuxqt4EvHzSzglo89UDubGVl3n","14Wy_kwB8owAifspDnMDW7rr6Dvy2QTXN","15BfkCe7LSYd6ituQ97h9TSgx7bXj4xF2","1-7KHQZ1eNurC2VmfHYcQ5aukatL_-wzZ","1eHZpzLFAcG7ySlf_VyOXLAnbgN0hZGN3","1UrtXchh3XZmor9rj-AHjTVUx7XAxVb-g","1hDB1FVfGEDw5qG_o9Tg3Km5RsMcuvzKq","1R8-0K3qXDzUAE80-XaCs3BJKUuyunJ0y","1w9cs-zW7Gy6pjYoEsiW02GhrHLkHnVWq","1Qr9wvrV68XlBUDViSvZ84O2kJUXeWEMl","1uwED-7edD4Ki93WWAl9aO-RdxeZFLbE-","1LE_AnEJisDNU7nWopOdaZKCRvM8JHElq","1izfBZACeGZuxjsdaKuJEjlau41E6HLbL","1cyjTMCAwY3zqBFRpbdGUuk5MYXpiGuiL","1u2TFfakI_WE7QyqnUbm6G5gEBQOHLf8Q","1GCscmQLS-9WyCi8tIg8UK8_svB6AJx2G","1nty94wQ_owryStdFHz779hFwRRdkWLmJ","1U6M-FPx92KHIh7L74_lHzQyFaHkXvAbJ","1swcoUifsYBPUXffHj3VOLefYIiJWCOS3","1bPoyx-0jOCc5LXjEfG9-QgBEM4mPuFUF","10mWCzZQWe0c4QJ5FWo_NKwnHr14BBEnW","1Jdsz4fVR3fznKZTduJiGfQTxHn3j5JFq","1JhCHZvPL7ZTc-Mxg-XnorKEYE8y06-M1","1UfeGX8-0Nelx8_sOgcUKV245kV2LhlHA","19Zy1bvhOefAQN31tngz4Tm8ukOq59t-r","1D2BbduYMCN-uFxdBrw63ovr3Kb09DqET","1J8unrKI-mK636E1Kdx9egcDPIrLnwPV_","1Ier2_471K5T0Q-J6jVO2Tdz3i3jzuF23","1gVPDiLpKiqFifuw3X4cvjL7_LeA_KXHK","1nbLIIdMz76Zw25Pc3A0n9mR-yBhwjjj7","1kqKljxUKHWistDG3ft39j1vRu00ws--h","1gnolGH19TjqDfUQPTlHQ__IOjkSREdJq","1oDeLEc5uhW89XM6sVfoxM3WRxksdYslx","1LSXayDe-E7SEEDX9UJwMjQN8INW9PJn-","1rd7VzjifAsgQ868Fm2ImlOMIf29qOj-7","1JqN9VYzHl6Mjt_kjen92Z87miZavfUJz","1v4WQ8UAzABVtennjoSRAzrr1SRH0LfOE","1eEyxG6eR4R355aQqRq8jZO5ihH-ucAjN","1QnlBCBS97VXzqVLpEVzVdiev6LYMXjsv","1cjEJep4udo3d3a4uzUcb0oVQpnwe916x","1UosS96BaHOiYIIxjvPtdz5fWi6_8T3X4","1H_k2GR00wCBr4DqOYHf-vNjcHg73qs_i","1aa5-JeO1sthoUzET4mjzdpBCb5K8DgZO","1UJnEjCOnDAlTPzmI-vvropqpOaSUDxGR","1pSpjdI8Vj9DzRt_rCFI1lsVlwxhxMmkM","19-TUsoizLPp5G_M7kHdZaQ2pXac8c38z","1edwIFyA7BJ7budzxu34A0MKo0UQWhYPm","1GowLTu_mN9aQfBew1WYCI76b2HOfe4Fb","19u4bhVAerRR-160FYwxU8392PbjFONvx","1F-Chklr-d3g6DYzhi6YphAi0p0Vde5m4","11C6SgZoUu7PwMUryhtsPMXX_xDU_gDhF","1bSA_eJ6CtN7jS1rZgbBENMiizXPhwOss","1gOAUx2rknosZ7S41Z0QMKzxq4AF61bSb","1FS4wxDcP9DFSd-Qn5UHhLLZxC03IB_yO","1YJYDVCQlJmYuNasPo5khzb_RSu6MxqUV","1jHk7GsfVGCH4cxO9MXpWEypmNR55bsZd","1JPc0v1LiWWqNSHV1Qly7t0G4UBbgy3HJ","1FY2IvbNxv6IyvPQlP-apc-mvPVW1Ffln","1_doC4CoR9i-YojeYGRfwriG0RP9fD45s","1mhpaNG-8TIZloB2RcuC1gu843o-GxYAN","1q7fUod7vNwKMznPoDBslfk2FiGJaN4Fy","1cIpY18ycUE2XbVkFpN0ByBZC4sCocgww","1FkTHTJT1OdWwkYR07yV2ax3ezjmLY-0R","16QWVZbfAgGen9-w4UDFUdQKubaQstjBs","1VG4IusZLKwY9G-_vRhMTObUATqYyTaA4","1Dlx7zB0t_t4OnFS11hUUypcCw-nEC5rJ","1PJcxHeR8nIq-Q2uTPQk9o_x9J6SBbHuV","1wKXIvo1aOQRgyPzc6_Gpnq5Ofzo6KwRx","168ndDBDU-ssVD8cgxZjPla0U9j1QGhgh","1Sp1FhP2h7aMoQM8X4Lxx1GAQKH3vO50z","1pF9gNDnD2Kqy6lydA6vxkEq_79DNnOJB","1YzBL_RLnLAZNmosTSv_GKCzA-YWSpqjz","1_4hUfjdPDA1cqlFpWY2Foo6i_eGqiixN","151a74Dd9HniQxf8JetIUg45N9QVntULG","1ODwpgjkBy1wiBB2smU3c2bzPfg25y-3E","1kotNRfkzP-jyUA00QGvlvZhvAN-MR7mT","192_cOPCu2hd5EUNTIvr2zYECL00jxISv","13jLXhKGZmhNEfBjBwryB0HVLB573xCd_","1ExlZfwsaXRZh0ojer-pORg02lVpLW4vX","1ymGElsi8fa9Sv7ainmT4dyBcdfEaqc84","1l9EJE6NQ2g6xmQbWetnZWXJYbxtxd7uM","1JmNkCgV-3jE9C9pSTlp0hSvO743I3rzl","1lMsDbFspjVWF9jR3Yca3ltMJU7M0Sc5R","1rlaQS6b05qhLWVbhaa_eexdokoYOkJMK","10Hl0mm1Z4s4tPXG7Z0ZhgpFuorgjGDYj","1pAaIq1wFyq_4i9lTAne7nSJVSO4vJMPK","1T7XT3r-Mg3lTJWicT7301IOAvEILaHSl","1WDSv3ILXJTp-TWvcuARNYIGXWMYptcMs","1FYOcXBDnK6qgsobGwrY7arCeGtQcw7CI","1SUgY_-A9lLfNAo0lUdt9Z0z3D866Ay1z","1zOAIEbbSZGWQhaFhOs02i8BCTy59km2U","1JNcn4uMPxDYZDU1j5yLQxg2w1Osyyr7F","1qIO03vwSQCbkPwCez9N532BkvDb91nF5","1MhNn3nU8QIplYNFOZFV_5FXEkOvcnvPQ","1A3os8TDk0mOZ93_6IsHZwF1hAN3z3Wbg","1V3q8PlK3UCyXdhcjy4YEzmM4jn8xP7CC","1kbzU6Gag6pP-_XADZsRqr72DZomoQlpx","1SUcDhGSI2HJ5BOkhg6lPRnHiUPhh0890","1Y9fXwE5yK5B9tjl3kzBwIT41kHv3CwVZ","1bsVtZGanoFq7hFWQx3q9pxTxpynsi8rf","1a-XDe_VrT2mufLAHvEMWuFLDZQJPBAg2","1urWR9-RiQr7SbKxSHg2a1gTxipa9pABj","1bFH9on5Cc9uD1wtN0VJbTlr8SvDm5qLc","1vqrJQwXo6MZRjnpe6v9ICuCldMozsMuv","1Bq2MU2UdeHy1aUMjZNEYocuNpT-8-Cwi","1yYXBK16anFMmgLbeI-I7JPZKEiCh1MoX","1aCaXMwDy0-6Hv9E2hi94pciPRELCxzy7","14CnM9_3lOVJ52mEcW3ibVHLHUn3VaXTk","1GFURxgpdWvC6mlL7HNnochtBQmp_w60h","1TxPcq0XZfccScDSa63MA2fVduYsqEnsH","1gdvaD-PhL5e7p42mEuOT1gQoWdh6tFsm","1wKimFm_z3Q9yA8on5WmcL_oT7kN7iNq3","1d_djMHt5mF8iWYpWFOB_2EpQHWGoMqLK","15WgZcwFTtnzcGa-e2tcnWsW8i4j9bS5Z","1eAXQ5phhhsiOnR4VRF7ocmx0X5mi1qKl","1P75hscSq0SFwgNbAy7q-KGYD_SEdoZOS","1FY3VVod8RKp5ZcCQWveubFD7U5dBd6_P","1h_mXDZvE75SYpCT_31pANA6IzKhInh_V"];
+const th=(id,w)=>'https://drive.google.com/thumbnail?id='+id+'&sz=w'+w;
+const dlu=id=>'https://drive.usercontent.google.com/download?id='+id+'&export=download';
+const wall=document.getElementById('wall'),more=document.getElementById('more');
+document.getElementById('n1').textContent=IDS.length;
+document.getElementById('n2').textContent=IDS.length+' gambar';
+const pick=[0.18,0.47,0.73].map(f=>IDS[Math.floor(f*IDS.length)]);
+document.getElementById('prints').innerHTML=pick.map((id,i)=>'<figure class="p'+(i+1)+'"><img src="'+th(id,900)+'" alt=""><figcaption>'+['Di pentas','Senyuman','Kenangan'][i]+'</figcaption></figure>').join('');
+const top=document.getElementById('top');
+addEventListener('scroll',()=>top.classList.toggle('solid',scrollY>40),{passive:true});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -40px'}):null;
+const PAGE=48;let shown=0;
+function add(){
+  const end=Math.min(shown+PAGE,IDS.length);const frag=document.createDocumentFragment();
+  for(let i=shown;i<end;i++){
+    const b=document.createElement('button');b.className='ph';b.type='button';b.setAttribute('aria-label','Buka gambar '+(i+1));
+    b.innerHTML='<img src="'+th(IDS[i],600)+'" alt="Gambar '+(i+1)+'" loading="lazy"><span class="tag">Kualiti asal HD</span>';
+    b.addEventListener('click',()=>open(i));frag.appendChild(b);
+    if(io)io.observe(b);else b.classList.add('in');
+  }
+  wall.appendChild(frag);shown=end;
+  if(shown>=IDS.length)more.parentNode.style.display='none';
+}
+more.addEventListener('click',add);
+if('IntersectionObserver' in window){new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<IDS.length)add()},{rootMargin:'800px'}).observe(more)}
+add();
+const lb=document.getElementById('lb'),big=document.getElementById('big'),dl=document.getElementById('dl'),cnt=document.getElementById('cnt');
+let cur=0;
+function show(i){cur=(i+IDS.length)%IDS.length;big.src=th(IDS[cur],1600);big.alt='Gambar '+(cur+1);dl.href=dlu(IDS[cur]);cnt.textContent=(cur+1)+' / '+IDS.length;
+  const n=new Image();n.src=th(IDS[(cur+1)%IDS.length],1600)}
+function open(i){show(i);lb.classList.add('on');document.body.style.overflow='hidden'}
+function close(){lb.classList.remove('on');document.body.style.overflow='';big.removeAttribute('src')}
+document.getElementById('x').addEventListener('click',close);
+document.getElementById('pv').addEventListener('click',()=>show(cur-1));
+document.getElementById('nx').addEventListener('click',()=>show(cur+1));
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=null;const st=document.getElementById('stage');
+st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+st.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));sx=null});
+}
+</script>
+</body>
+</html>
