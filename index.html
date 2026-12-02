@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galeri Hari Anugerah Ashabul Yamin 2026</title>
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: meraikan, tenang, mewah tapi mesra ibu bapa
+   IDEA: album majlis anugerah bersampul biru tua berbingkai emas, seperti buku program
+   PICTURE: kolaj gambar sebenar di kulit album, kemudian grid gambar penuh
+   COLOUR and TYPE: biru tua #0b2a5b, emas #d9a93b, putih; Playfair Display italic + Poppins
+   LAYOUT: kulit penuh skrin, bar ringkas melekat, grid rapat, paparan besar dengan butang muat turun */
+:root{--navy:#0b2a5b;--navy2:#071a3a;--gold:#d9a93b;--gold2:#f2d27a;--bg:#f7f8fb;--ink:#14213d;--soft:#5d6b85}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.cover{position:relative;min-height:88vh;min-height:88svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:var(--navy2)}
+.collage{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:3px;opacity:.55}
+.collage img{width:100%;height:100%;object-fit:cover;display:block}
+.cover::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(7,26,58,.55),rgba(7,26,58,.92) 75%)}
+.inner{position:relative;z-index:1;padding:32px 20px;max-width:760px}
+.k{font-size:13px;font-weight:600;color:var(--gold2);letter-spacing:.02em}
+h1{font:italic 600 clamp(34px,7vw,58px)/1.08 "Playfair Display",serif;margin:12px 0 10px;text-wrap:balance}
+.inner p{margin:0 auto;max-width:520px;color:rgba(255,255,255,.85)}
+.rule{width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 26px;border-radius:99px;background:var(--gold);color:#1b1300;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #e3e7ef}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px max(4vw,14px);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar b{font:italic 600 18px "Playfair Display",serif;color:var(--navy);flex:1}
+.bar span{font-size:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:500;font-size:14px;border:0;cursor:pointer}
+.grid{max-width:1240px;margin:0 auto;padding:14px max(4vw,10px) 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}}
+.ph{position:relative;aspect-ratio:3/2;background:#dfe4ee;border:0;padding:0;cursor:zoom-in;overflow:hidden;border-radius:6px}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.ph:hover img{transform:scale(1.04)}
+.more{text-align:center;padding:0 16px 40px}
+footer{background:var(--navy);color:rgba(255,255,255,.8);text-align:center;padding:28px 16px;font-size:14px}
+footer b{color:var(--gold2);font-weight:600}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(5,14,32,.96);display:none;flex-direction:column}
+.lb.on{display:flex}
+.lb .top{display:flex;align-items:center;gap:10px;padding:10px 12px;color:#fff}
+.lb .top span{flex:1;font-size:14px;opacity:.8}
+.lb .close{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;width:44px;height:44px;border-radius:12px;font-size:22px;cursor:pointer}
+.stage{flex:1;position:relative;display:grid;place-items:center;overflow:hidden;touch-action:pan-y}
+.stage img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:24px;cursor:pointer}
+.prev{left:10px}.next{right:10px}
+.lb .bot{display:flex;justify-content:center;gap:10px;padding:12px 12px max(12px,env(safe-area-inset-bottom))}
+.lb .dl{background:var(--gold);color:#1b1300}
+.hint{color:rgba(255,255,255,.6);font-size:13px;text-align:center;padding:0 16px 10px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.ph img{transition:none}}
+</style>
+</head>
+<body>
+<header class="cover">
+<div class="collage" id="collage" aria-hidden="true"></div>
+<div class="inner">
+<div class="k">Pusat Pengajian Ashabul Yamin</div>
+<h1>Hari Anugerah Kecemerlangan &amp; Apresiasi 2026</h1>
+<div class="rule"></div>
+<p>Kenangan manis anak-anak di atas pentas. Lihat, pilih dan muat turun gambar dalam kualiti asal.</p>
+<div class="rule"></div>
+<a class="cta" href="#galeri">Lihat galeri</a>
+</div>
+</header>
+
+<div class="bar" id="galeri"><div class="in">
+<b>Galeri Majlis</b><span id="count"></span>
+<a class="btn" href="https://drive.google.com/drive/folders/1H6dqxoR6RqzIDfNC0ElXU5tUStVw6F6f" target="_blank" rel="noopener">Muat turun semua</a>
+</div></div>
+
+<main class="grid" id="grid"></main>
+<div class="more"><button class="btn" id="more" type="button">Tunjuk lagi gambar</button></div>
+
+<footer>Terima kasih kerana meraikan kejayaan anak-anak bersama kami.<br><b>Pusat Pengajian Ashabul Yamin</b></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Paparan gambar">
+<div class="top"><span id="pos"></span><button class="close" id="x" type="button" aria-label="Tutup">×</button></div>
+<div class="stage" id="stage">
+<img id="big" alt="">
+<button class="nav prev" id="pv" type="button" aria-label="Gambar sebelum">‹</button>
+<button class="nav next" id="nx" type="button" aria-label="Gambar seterusnya">›</button>
+</div>
+<div class="bot"><a class="btn dl" id="dl" href="#" target="_blank" rel="noopener">Muat turun kualiti asal</a></div>
+<div class="hint">Gambar asal dibuka dari storan sekolah. Di iPhone, tekan lama gambar dan pilih "Save to Photos".</div>
+</div>
+
+<script>
+{
+const IDS=["1sX_1FuxGRGa2EHy35Pg_1P4ObJ1kJ8VW","17T8KcWMVP0V6O3CyI3hZuVtwtRPyEvPq","10jrVANSmaYI0fS2sYLIvFx3yQRGfhHXl","1vQ3dLW5OrDADrtpL5xReV19Oam6TiVv5","19OfMPum4TpJ3LXH6pluNcYUyu7jcPBhq","19Jf37a89xpQUkVG24vWuCMPwztu47x9X","1K8IAW0uTmVb5PLhp8kt_2EyB1ozT0XCz","1iDJf5Gs_z8krteBNjDHaC1xBfULgfWZd","12JACD3D39pFtyLChL6ACYa0rvtVG7Y3a","1RrEHOw4837ong24fB41-hV6ItYBl4RO6","1vRvzs_8RbvVgO-y3dEOfobznALT-OJnl","1UFJ1t2_22sJfbzZVAqkVKqFzJ7exnTmp","1wyzI5E4YJjmH8K_NO0Uk8g8OKDQQ5lOF","1IwCiJJVGjXllGMTK56ORsGnKn3QcnOqJ","1OII8VhvpfFhVzIC-9xOolnYa8JFMWTd1","1QxSBT8_70WpFbEIkcebr99ZIF-zCD75z","1L2dsFI5OAqq52rwDwG3uNeKvXm0JtM8c","1_uWzABPFkGowUD2Vrj04YiJCKGrDG4T5","12UCfRl5sTkMaN6gaLN8Gsg7PE4u-SV1N","1Hc1eMPVUNtDiT4KvQ_8e4lqGFDajT2r3","1XWYwR1JTHCc45KutUVWzjdC1E7inlD2x","1njPvBV6ag053jmf1sn-NbYDLzoPNMXaw","1wynMGgesG4UZlGU35KouCkrwu1I0HeUU","1bmVa6qgs4J0gm-zT0uPb5ZFOdJOF0lDb","1GFJrM6pfJQ7tZOUxS_BSNwei2xNqKb0W","1tr9g4kk6wuhygi8OtaFX0V20HzAUzMQZ","1noC2YhQQhlZnF_fNjt5c9kwAOY9bkI77","17s3BTCSYswSGRKv33o-r3cLGVfuI42LN","1Wk3K7G1PzYRxh_9CN8K-gjawTXnp8Iwh","1t8lZI1hhf24SFwWQqVrD5GKy_D-7zA57","1nwsaebd7MVLnZz1nkdwhQdipbzMKHaEs","1mafIcdagis0oFVozRm_6oxmHek8Hf0F2","1taeRW3hh47j_tL8rK9t-jeTPZfzK8atn","1ruzku1sXp4kKAlKqb_3R9rBPbb4wIspY","1nvjRC5gDFqE2Ov7UNzs2ARnD7K4Ck3T_","1rQGCLtVR1L_EGdDk8ESXV9A9rPjtFCfv","1siFEyGKmAkb83qLlK4vWMBk-FelFWiuN","1uSIlHitk-zk5MBpmtXPwfh8fsyMrFT6i","1SbfJYIva2z4rqXo5nmTg1OYEdmaznLxL","1vaGhJ0Lb3MtwUVTOVG0_2PruDbzRzPKa","1ZNGi4uF9UzPIgpZd36dAABYBDgjO1X91","1jcLTJkfemEc7Hdys_J6_O0GacF4f-n2m","1mjl-cNy4YXeaKBTZ7Q-2RDHhn8d6y-fE","1j64OgFDDP8qJhnln-JewBl-Yf6qdxnGw","1qzxNpYfiVCmATnfWrwm84AmLbj13vw7z","1jQcvsM63S-gebjyvtxrgktzOD95ZGXbN","1kRPbBV7VAagraZ-6BS2mx8DE0fcGq06Z","1trdLz3b4YBvXnOwMHF0K7w3phfZbMK0g","1KqdjJSufQt-uGiFz3Yfq9-oO8wnotQ27","1tGlyWZVWmH1r6KlK4bd0rUtTEAsP_Vej","1Be1q9NAF7Q6wjSRI9kjPRyYU5-uSxsGa","1M0NSpgzJePquJMaUM4eJPdXGoKoxsitQ","1Ebb7bGt85dkPKfttgD8Y755E5J1tbpQf","1kdaiinZtgzgtzbqG-TyQ4qqmF-qM29PX","18l0G1FNtLwvQooHFP7btOqfCof7pU1M-","1-ctFlvId_5BsPflH82cvPLf4WfYtx4qA","1dOOVQ_T4wB8xNl1tYDKOncWft6Wz8eRt","1OH_KWj2OmSHL0BjzXcis8OadhhkQCu77","1y-PRxyFS69aznnahSFm19K1aNg6Cimj8","1BkFbglI1Qw9cWfL4DItnQwNZ0GI9d8Ui","1_diO2DGkkGvwQusISLKFN1NldP7phyJ9","1kBctVnfUaRAuKf8EK_bn06GowrE8cGIO","1OBfxDCmw9-4cdKTzuVhNiby_bt0VpDCU","1dRpAMUGw3cHyHQ_c5VihX5MKyyWkrzAb","1Dd1rcHRfPaHBkAib13ABHCOaTe7fITmX","19FOZ1ELmbq16XV0xnfWMuj28PzXn3JJW","14Run5wNkJ91fb6M6_bXSE38nT52ro30U","1ZX7ePYiBc8wZOGvCcsKOErkvonlcR54q","1CALmpRnMeDNuTydFsLYPZgqWqoEwQcjZ","1iTiH27KsKH-FsbFJA0uzuuVkqhZzlrPL","1kcZk1yD_X5RHdbSTreJfhipGSWgvl-gE","1a5S7IjRdMUYjD711gBY6rM3m8Vfvqbvm","1HFN7R2M0RSzuuIOLKeY7ZTySkg8Tx4sV","1C4Okm0m9XETNYPSLfKRCzUxkhL5fXqac","1lXdS55wqzA3vdv-867HAhqSRxPNDdp_n","1eFuTstQ4KQFhBGOX0nrx0tjo3c1UVTVf","1e783vYMVxkiXvrpbupNEDXVAH0XooQTB","1XbOXJyaW6gWvcGTT2C9SFu5N9t5KbB21","1d_CsM7Ome-bKSGxSXA4d0_uOgR2M8iyB","19QNE-zIopm4FgGdkz05_bSoCkBGCQxYd","1VfhaONy5kRsvdITyva5CLZqfcR37-zUo","1uCB7xm7iz-NKO6twuSKrMrMTypPcFwzn","1lfDp1Mj2xXDVVkqHBS-5oHpRjE7kirSl","1wTZp7jrEhMvqlWvpC1SM0DVPQ_HAQLMG","1glMiZgEtLVdqjzhzCY5KaZAt7sPUlfCh","1BOXS5yoLLVIDaXbcx_Jcchpob_Y70WpU","17m_VnHVOCXouZKYrIkrMu5b22rUUEvGK","1f8wXdRdzhJ1vLi9K8wY5xFg13R_rPEHj","1HF3aBFX_okwI4E5ymltn-oQgx-iRwKpS","1J4i9VnAxAhPk2zEc9QrE5ttHLNQWI6i6","12V6yC12wxNRfLV07V9GldNBubuBWev82","19pX32fGY49WAaWDD4hHLB4aIGj8p_CRg","1f33y-6gxBLw6Ouj7PiMvysqkT4APQ-mK","1st7HRgBiYwA82Lqb8R2OA9TZb0Tz_slg","1D-XPk0GgC0vfeoXyeWDKweLH-p1UmvpK","1K3HiPQSpP6kdD86er3I5us0a43osuE6p","1so8fvzhletsTWXorrrEw_xQepJvQ5zfr","1k-plWI_9eLaYmbryIIYKX3aE6qK_DlTj","19QplBea0cfeQCdd-ed2XV4dTXeTxbB5P","1OiROjhecspEMf3rWTWhFjHbiEswi-wsB","18aMaIx7iXNrTtVNeshbAGwfHoTnUhyc_","1eg9toW3ph-J20CGjuNby8dQa9zBAuPKd","1HL5mLzRKXgIG6eloDAhAPqfrdiEapZkr","1Yqiv2tDREVlFTI9Db1LYL-c4c39AIGEe","1K5Nz88_ptIedPOJm-iMO1GPsjd4JZVAe","1hNPHqvWnJ3wA3UnmuRHDFdbGp7eLtbKu","1KQHK95KQtXBrXK6vINEQG27qrau9_4Te","17Zgm7moDpZ49B57lTSEZO33JttJVhN3-","1fRjQNLTG7JI7i38qOAYPZ3Ild7-HuGJp","1bO1uZ3kT_EMfo7A_8UZ57MFf3EkLgI1w","10QL6TYLINBIH3bQuezG2awLuf7AyOeO9","1fY70L5zcx6H7ac_t9e04YC2DKRcziU10","1Uu3qgbR6itvs5Nrsl4SIQRo4otaPCvMQ","12s-cqNXoN2LYzLsvAKPCt0Fu2Jm9tt5j","1Bu0d_fRP_lbuFBYkQQZnBT9wjFv51hu6","1Tkq3-4xEsHOWsrImVDeQfNbwndSbO_lS","1Smjv60CqrwpG-I_kvwItJeakWdmsp5rL","1WPb4CFpmPoGUElX_FIY_UVufVlCDbKFC","10m10xRWUih7uISSCRC4qzygo7z29G--2","1PH8Uzbpz6EnZye5Y_smhm0xvGmydsQtM","1W7zslbIiIo-gKOQThrDghceVLFOxaVCN","1gZT89tQk-XJziH3xRPYt7CZd4dx2R-V9","1MezNNF8qk3N_rK30tjkLxibvn5oVNVr9","1ZFXyku03SxkIxVh3lpeiFQI2Q1Le2Mqi","1v6a5NQhYtJolC9A7psLtxXCqkSLbGK0H","1APG1vEKZLQMDwqTTBiClJ41hirE7GtRu","1_c-pMb9TzegCexIfvfmR-yO_BqGvYj3Z","1LLrYTa8zfqMbo-oMFfD3bfAIRwiAy4wp","13PqkCyPWi6BUUmV8v8zGG-c35HIfLrsP","1w-6APjznzMAPGEpNV6a7SDPRvEhh7kra","1HVC4ErPxnBInC9Q2nBi0aFq6e3TuHVhY","1XsVR1SchxkCO6QbSGwCekXOrjSEa5yVi","1OPuhRfGSa55SGdkNd1Jd6tO9GRMvj6np","1JPu0-6bxy_GWlJQCI5FGuV97SQW9vc6h","1c4XUymfs6xrNWrViEDaYGiTkD_x9WDq_","1ujzXi0TAneeumIyYBqY8JmTyp_e4csZJ","1DAhi7X7Ri2uuZuSWMI8u_YYw3pO0RST6","1pEAcSX3z0CQMvASj9SwYV67INX1U1rX6","1-Pl9FsMQZJHondR7l9JRhJw37Yngs3Wi","17gTlleajWeDQ56N4jtVWUKOQGDHfmc_W","1ZyfwtS-wrJaFBy49e_6f7I-4CuwBxCe2","13f1mVQNrOh-AqWiJxyQVubRA1apnmG4R","15kTSgfmYBwChTVwUfeQrLEyo1oDDii5J","1x8uiOQBeHAer8sjrLLWTf8fhuGsT_VA4","1qAGfrzGEOHLw0HzWk-RpXxOCM_q8HnO_","13PmXu0CsV9gogXE2lK8jFYnZ-KRVOBhd","1lgw-hYZ6oqH5Shz6VnRQ1QE0vhhjLI2_","1aMztDEGj2A5R76mCXcHI5d8k-6sykGbE","1pFWZRIAWulEU7cJNYCL5c60VS-Hrgn6K","1xaKg86K82c69HkihnHJZV70dJLs00BDS","1cR3BrRddaeRBJQ960nXupII6DZYPPmCd","1kXfrwsffhoHqU4ru3KUvl0wF9LDqADMN","1edxSLjgiqVwo_O8ackuRDN4nHkf2wkbN","1_It49dE5BBGwVwR7VYBSZ-folXE8o3F5","1w2_C0PCP_f0XZVxfiOHHIEJETMXifqpy","1ZFBvW7yzDmTp08XbTOgpgFHGYTpsSP7i","1CSmpdKT9pzkG45hsTg1OAa5L30CkM7Ho","1xyBf3MB5mp8_VdXZRFGEelqRvTHO50J9","1cS10oSjTAjOQgv8QEJQTTW2Lt_JAYM__","1P-LbiJ5F3ouqx7BDQnSjcpoy54VMG2Db","1M4ORhSXonGM0Wh6eiq4VCGWpFNyn-V5z","1VvK1mTDAX2Kar9dzxOwEZ1IxvdUIRQvc","1itICcIxYOR5rCx3iHE8D9GCcBFbL4rPl","1PK_Wd8OoRSq1_wKiWlqFoDgnuGJvC2_D","1zfNkTygZTQJT0_zoKtiVvYynnKhTd201","1m75pfF5DveSNdPlsBMuW1Vn5w1DNsfc2","1dtGlWNRLhtooTdthtoODqQkYVCKX4YDQ","11yY9WHcSgC6cB8EwCvwaA8Ec8Qh_X8oH","1ipnz5QOiaWHRy3CNQIR6yfyy_Vt_6PJ9","1VVZKH_oIH0jVhaaGUU0Y-6NqgkK3lQ9o","15yF0x9_4ftpZwdsg7yovmAIYz6cZUCuR","1oyEFt-x6bJZ8P-GoSkV3-ztrZpB2iFt1","1LBv-sy8HDa0XbWIfcSiXEjILGUrULjGc","1engtcBKis6T1fTtzOjh9ybCsf98kgBw1","1f8Xn4SyC_M0EKEbLb4TQEJZEjPPap7SL","1sOHvzUQ6VASKQXFhl_fqwADsk7FGiUzE","1cCnGGhW-0DvW08BvNml0YbnSqg8xYhVC","1LrRRSzbJWFIeddZC05MWTaRplpG2avdK","1aXDBBcPRyUr8Nux8fN_BI1POt4MjMAK9","1PHbHmUYKjrgv6s5stKR-zIaoaI7CmRdg","1S4GWg5Y7wDy8OgEIy7gjV4RgObAOMcoP","1lOMXnqiVP_twmcdCtw06UsucIjLjaRgL","1m6zkX6RD166NfV0YmVzK6C5k1AVoUJN3","1g_2YllqFCRLEIW8c43-EckPSZRffbR-c","1BgtDNy5gA6aubNA1fki7TlhEjWZxGhZn","1o24VrJAu33dDdkf8hXBDvHhfiliq12G5","1DKg2Ls_-DEPSsm7oJShXGZooqcs4AXDI","1lVxMHuuZPOvGLvNud6GPlOEJkH2FizSd","1lJ2p8KNU2dYOs2bbriKmg-Je4m9725_-","1OHYWzygMIaaDq1QyXTWk0BhOZeLipGOB","1w3V8euTtjdn6Z2UF407E3cH-knOTF7ys","1RnWSDq1IvrSnTccXJvMggLDQwusAk5La","1DpHeFw9bS0lkCjoR6_JQFJaSmrMoyFXK","1sjwe3eW8zloszuzDD1yvBXTGQf0U-Fhz","1liL94crn1gMPkf1r1pGJiyZkaGTmQDX-","1etg1dsS_sZfbjzc3n7V12hcoTfPN7BBN","1sWdQSlGa1s_jD6ERrN3uXYrQdR9BPRFj","1qzlcIa7kmZwhSQBuW-Afdl3bEH1onXz4","19ro5Pel7yGycEiQo-ycOvcdsWba7zVh7","1e5XV-YcWytF4wa4SVPr_qC6ODVepsI_C","1-G9DZ2NgixC571Hfj77naPsUae6Smjbk","15Zi9e5I72ppzQLrr9V4ybtrNGrR7rn3z","1IZZMb0AAznWDF07GygsySz1_x3MmuzTC","1O8VL3-wwDJCa8nPstyy17rHjtpTxzE6X","1-0UH2g3q1DN7b02XKbOreWbMo8U3-dQs","1WiI-Oa6W2d06qZJM4dXBajpI67i1G0tR","1Zf4FaDZITETHNTr3zG7g2XE3S3wEAzqJ","1PbbGQ4rNwza2cngDZvK9SevbHqjJaQZH","1Jyzw4AjQ2i67dLfd3uGLS1KvpWzw01yB","1-t-QIsUc44FgDQP4UQsU1S35DR2exJON","1ZDv9jPALhlaXC0J6-5cBOyqCf002L30i","1UidH5IyavcFiIWXx4nIsWMYqarW5I4Wx","1EzKYekOy7w9eI0SzYhepyFoJid44R7J1","1OhAH5biq9w1tpIMNqu7uS3djrgzcXQGO","1EBCVMOqNfmfawEkB89bCzysU6wQTrOtp","1nsmisCJE7su9Bp3nFZ2ITpcbg0RWT9rv","1Wao29OKvVO42i-iEo-s0XmVan9vIZ7JG","1g1XFGcGGmWlN9qlZSp3NXJIbh7TK1-vZ","1GScUpbLCwzab-6s-2n2n7z9JIl9UUaaY","1G_lORDxPpb2aqtJYLAEEUcfQv9bn7GEM","1KQnmuotLhkA6_hc-5jdoCb6_asKEpiYa","1_5bGyaZ5jzVmxfLRxpfGyMZMi0Uj67Gy","1rKOqEfegQygwab-lGrpfFoiH1uDKak8K","1lbMCAS3qK68vNZNxOS9lzQs_e38SqkHS","1VbAWECYHgrWA1KWr-zQvXYNWbcPRvLj9","1iDwkemojpyXs5-uJBhmJaOJn4pXmRGLO","1PmysKy_ODl9u1b7d0DBxMWJ9W-oxHKc2","1tY9hnqttwWtXu-hSvjr_vrcxHSMz1tV-","1WEFEuXG6n39AkO2xgCEZb5vfKmxjpB_1","1dk0A2hG2rQ7QhMmSfOt4PHOy424ms_oH","1418vEifZ6ypD7065rvtqTMAflcX6rrAt","1k1_c-XeGYTKvG-uw4oo1B460R8K3Iv3o","1_lPZAYA0Y6lKAQFQn25_bo4KFuH2MYNj","1906PqZLyW3fOdt077K25-nvvL7kEqCHW","1kRvCRVc3jSQqPQPsKRRRFhmZD07N8AOd","1lmMP6s_lNOhVRy6UevJt6p2XA4NpCP7I","1sjnp7Tt9i5P8D5BlGNf_rluoTwbmAuUy","18JgvWXCi2YzHAV9xe3JK_r2QFbE5CIVS","1Nnk5_HzWDXvyXKyGV_x2ZoDt9h2HoRT-","1kVIGU5Cm4YZz5AXDmbtoqWbfR4hHkG5N","146-d_uMbIkpxKp2MqqDZIoHFMwdHmyqA","1kxR9IZtZDnCRKYHyQtzarC2dTulZvBmp","1TEO_F7rJPTP13yGSIlYcyEdHH_MSysVI","1jMHwxFrWY4vTXWMKiXKnwYXFTIgH5Pvo","1QXy-PM1uPZXyVjNCsf1lWM1GDN5GhSRY","181bQYNFmLwChTvoYxlqY9uZuR4IeFUFp","1ZYTR_miF8b5E2dTK5xc8aOmJCskeuiTT","1hqBUWyfsuGyHs3B9cugR57KuJx_WxcYo","1o99IxwEHADw_U1504l-93DJ-ySlb4JXf","1U4xvg1i3JwamQKx1W3jXaPfpfj3UlRBp","1MkrScZFQa2QPsexe8fI0mvzRNF4uw6yC","1fXqq-ATsM6vpKR5UcrAf9GlMi19jx1N5","1ng-UCMHR6yVHhkTayEzpRDzk30uQcUwt","1Qq9KzSmIGkuKhiI38gGUFwodKDqjuOxH","1OxtGUdOkHsCq7zdZQaSqI04e50I5Dut-","1k4HqvFRPEJ4S0CqRMbvC1hTQKZPqGnol","1Qywzd4Td85xbg-jRoU9xLU-03j9ZsoMH","11qBj1vMUxRQMg71z_ft8Iu85sfYLAhxr","1ldmgFUyeFGlkpZMr2YoKLuloBqnmM8no","10xsj4mmfWQlobPCbHhi1CByzGdE5EBx3","1dACVS5H3kc-PCj5IHQqlEUW_SYOsclqZ","1N2lSqQtHQIQOFyR5znbjqwm_BkkYuguj","1ozV0Isjc_H7NJof-mKFaqoofy6gKVlg1","13SDx41dDiODW-4ned8YkRq3eIbSK_z-h","10I3PauFWRtz1tDVs4weXMKPJ90OCV_MC","1TdMXGgMTdB6Urrkk_Yb2gkpT_VbMfkvr","1jksPLLqoOfoYrpJvGWzTTshvAtw7rKcP","1LpyCla_lM0ZeRBe-BqYoL7HSIKJCyUBx","1qii68BNVDWHI3sMWqOALmoZ4ZNZX7ReY","1oJNCv7ZZDdP72DG8vzEg51gugZrO2V4L","1K7a1j0Xh0e_iTsjHu2Pfb0MkvJUr1ZAY","12d54LZjiXoAAJkl4Yu49KsZ8fEJjvbNn","13wszHOuvHILh1fcKZTs0jL8tOXW_OAUh","1RFOYMe3vlLMu1yxEVN-Ig_KEEOL1CUKi","1fGUYXsLKR-m_DoKAWRwE5d_eNjMnks8a","14ESm8ABQP_feDbKPdAKnE0QH1g93qIKU","1d3rNHFVrohC6wx36vbtSUkZITa4EqQQn","1hOhExbJzohRCsHNluffhVOQw9v2JGsP2","1F9JPK9RoyqS-RCGqA_ZIVIIUKKaPrZtp","1YP5LvIf5_ozqG5p1J20oTr3XDAkAuIuH","1VR1NBbZDq_sIMQEFERG53K0gAU0PWiyx","1_jMNVvNpMMuTIr886uutnZyze30QpOnR","1nTPF-2rx0oqDJVT2Tr8dCn1fZ2W42B9Z","1_WhADVieva1YjQqMUFlaDp0ZOhneEhQ_","1wl84fQCrjtH9MlPA4eWpoaIorMvUrwGV","1pKDX1NHl3qdJdt5mykuTtcFpmRepIN7l","1VhvuQD_jRtr4NKYIOqyzqJXMiJXDL9HS","1EaJSWzohIL9swguFTIW2HgGcGsbwVaUI","1VNN_K8Goe1BooRemyBQeaxhT-bsmOjRX","1pucfQfXA0caPGHbSwV_TtQ-eB4bZnEUt","1BJOeLxcEuhaeOHhEK5uCk-3UylePokAY","14QYKyI9fR2dec5nMT8k_3f6X4xaeaJj6","1vSKKwlzL3nMqCm7e9cLwPHbVNmEGVS4Q","1j59cHQ72lj328Pz_pYAWYo9SMX4o0FQR","1h8spgrHaegaq7SWgzYVksGTGPqHsBAhL","1N5903kWc25qRHK4fZWgtRQFuiHMPmfkr","1T7w_i6_6nxrJ6EJgAdEzNZzqCCvASN40","1PsiHvqWqnnbdhKEbkcS1DuaD69tw-5yF","1sDi50BAHHtI0EjS-e89LucYAyGTo6xN0","15K41eOZjjsNjvP0xCr-cTN7xTkM8Nje2","18_aPa5czxmYtE2RIiwFNlJUB7xXggcn2","1gZxWm0RSWAhW_pC3y1TJVE0T7OIoccMI","1zUGZpqftrPk3vqSUfjb0GLLWq9dNi9Vg","1nonktUwuxqt4EvHzSzglo89UDubGVl3n","14Wy_kwB8owAifspDnMDW7rr6Dvy2QTXN","15BfkCe7LSYd6ituQ97h9TSgx7bXj4xF2","1-7KHQZ1eNurC2VmfHYcQ5aukatL_-wzZ","1eHZpzLFAcG7ySlf_VyOXLAnbgN0hZGN3","1UrtXchh3XZmor9rj-AHjTVUx7XAxVb-g","1hDB1FVfGEDw5qG_o9Tg3Km5RsMcuvzKq","1R8-0K3qXDzUAE80-XaCs3BJKUuyunJ0y","1w9cs-zW7Gy6pjYoEsiW02GhrHLkHnVWq","1Qr9wvrV68XlBUDViSvZ84O2kJUXeWEMl","1uwED-7edD4Ki93WWAl9aO-RdxeZFLbE-","1LE_AnEJisDNU7nWopOdaZKCRvM8JHElq","1izfBZACeGZuxjsdaKuJEjlau41E6HLbL","1cyjTMCAwY3zqBFRpbdGUuk5MYXpiGuiL","1u2TFfakI_WE7QyqnUbm6G5gEBQOHLf8Q","1GCscmQLS-9WyCi8tIg8UK8_svB6AJx2G","1nty94wQ_owryStdFHz779hFwRRdkWLmJ","1U6M-FPx92KHIh7L74_lHzQyFaHkXvAbJ","1swcoUifsYBPUXffHj3VOLefYIiJWCOS3","1bPoyx-0jOCc5LXjEfG9-QgBEM4mPuFUF","10mWCzZQWe0c4QJ5FWo_NKwnHr14BBEnW","1Jdsz4fVR3fznKZTduJiGfQTxHn3j5JFq","1JhCHZvPL7ZTc-Mxg-XnorKEYE8y06-M1","1UfeGX8-0Nelx8_sOgcUKV245kV2LhlHA","19Zy1bvhOefAQN31tngz4Tm8ukOq59t-r","1D2BbduYMCN-uFxdBrw63ovr3Kb09DqET","1J8unrKI-mK636E1Kdx9egcDPIrLnwPV_","1Ier2_471K5T0Q-J6jVO2Tdz3i3jzuF23","1gVPDiLpKiqFifuw3X4cvjL7_LeA_KXHK","1nbLIIdMz76Zw25Pc3A0n9mR-yBhwjjj7","1kqKljxUKHWistDG3ft39j1vRu00ws--h","1gnolGH19TjqDfUQPTlHQ__IOjkSREdJq","1oDeLEc5uhW89XM6sVfoxM3WRxksdYslx","1LSXayDe-E7SEEDX9UJwMjQN8INW9PJn-","1rd7VzjifAsgQ868Fm2ImlOMIf29qOj-7","1JqN9VYzHl6Mjt_kjen92Z87miZavfUJz","1v4WQ8UAzABVtennjoSRAzrr1SRH0LfOE","1eEyxG6eR4R355aQqRq8jZO5ihH-ucAjN","1QnlBCBS97VXzqVLpEVzVdiev6LYMXjsv","1cjEJep4udo3d3a4uzUcb0oVQpnwe916x","1UosS96BaHOiYIIxjvPtdz5fWi6_8T3X4","1H_k2GR00wCBr4DqOYHf-vNjcHg73qs_i","1aa5-JeO1sthoUzET4mjzdpBCb5K8DgZO","1UJnEjCOnDAlTPzmI-vvropqpOaSUDxGR","1pSpjdI8Vj9DzRt_rCFI1lsVlwxhxMmkM","19-TUsoizLPp5G_M7kHdZaQ2pXac8c38z","1edwIFyA7BJ7budzxu34A0MKo0UQWhYPm","1GowLTu_mN9aQfBew1WYCI76b2HOfe4Fb","19u4bhVAerRR-160FYwxU8392PbjFONvx","1F-Chklr-d3g6DYzhi6YphAi0p0Vde5m4","11C6SgZoUu7PwMUryhtsPMXX_xDU_gDhF","1bSA_eJ6CtN7jS1rZgbBENMiizXPhwOss","1gOAUx2rknosZ7S41Z0QMKzxq4AF61bSb","1FS4wxDcP9DFSd-Qn5UHhLLZxC03IB_yO","1YJYDVCQlJmYuNasPo5khzb_RSu6MxqUV","1jHk7GsfVGCH4cxO9MXpWEypmNR55bsZd","1JPc0v1LiWWqNSHV1Qly7t0G4UBbgy3HJ","1FY2IvbNxv6IyvPQlP-apc-mvPVW1Ffln","1_doC4CoR9i-YojeYGRfwriG0RP9fD45s","1mhpaNG-8TIZloB2RcuC1gu843o-GxYAN","1q7fUod7vNwKMznPoDBslfk2FiGJaN4Fy","1cIpY18ycUE2XbVkFpN0ByBZC4sCocgww","1FkTHTJT1OdWwkYR07yV2ax3ezjmLY-0R","16QWVZbfAgGen9-w4UDFUdQKubaQstjBs","1VG4IusZLKwY9G-_vRhMTObUATqYyTaA4","1Dlx7zB0t_t4OnFS11hUUypcCw-nEC5rJ","1PJcxHeR8nIq-Q2uTPQk9o_x9J6SBbHuV","1wKXIvo1aOQRgyPzc6_Gpnq5Ofzo6KwRx","168ndDBDU-ssVD8cgxZjPla0U9j1QGhgh","1Sp1FhP2h7aMoQM8X4Lxx1GAQKH3vO50z","1pF9gNDnD2Kqy6lydA6vxkEq_79DNnOJB","1YzBL_RLnLAZNmosTSv_GKCzA-YWSpqjz","1_4hUfjdPDA1cqlFpWY2Foo6i_eGqiixN","151a74Dd9HniQxf8JetIUg45N9QVntULG","1ODwpgjkBy1wiBB2smU3c2bzPfg25y-3E","1kotNRfkzP-jyUA00QGvlvZhvAN-MR7mT","192_cOPCu2hd5EUNTIvr2zYECL00jxISv","13jLXhKGZmhNEfBjBwryB0HVLB573xCd_","1ExlZfwsaXRZh0ojer-pORg02lVpLW4vX","1ymGElsi8fa9Sv7ainmT4dyBcdfEaqc84","1l9EJE6NQ2g6xmQbWetnZWXJYbxtxd7uM","1JmNkCgV-3jE9C9pSTlp0hSvO743I3rzl","1lMsDbFspjVWF9jR3Yca3ltMJU7M0Sc5R","1rlaQS6b05qhLWVbhaa_eexdokoYOkJMK","10Hl0mm1Z4s4tPXG7Z0ZhgpFuorgjGDYj","1pAaIq1wFyq_4i9lTAne7nSJVSO4vJMPK","1T7XT3r-Mg3lTJWicT7301IOAvEILaHSl","1WDSv3ILXJTp-TWvcuARNYIGXWMYptcMs","1FYOcXBDnK6qgsobGwrY7arCeGtQcw7CI","1SUgY_-A9lLfNAo0lUdt9Z0z3D866Ay1z","1zOAIEbbSZGWQhaFhOs02i8BCTy59km2U","1JNcn4uMPxDYZDU1j5yLQxg2w1Osyyr7F","1qIO03vwSQCbkPwCez9N532BkvDb91nF5","1MhNn3nU8QIplYNFOZFV_5FXEkOvcnvPQ","1A3os8TDk0mOZ93_6IsHZwF1hAN3z3Wbg","1V3q8PlK3UCyXdhcjy4YEzmM4jn8xP7CC","1kbzU6Gag6pP-_XADZsRqr72DZomoQlpx","1SUcDhGSI2HJ5BOkhg6lPRnHiUPhh0890","1Y9fXwE5yK5B9tjl3kzBwIT41kHv3CwVZ","1bsVtZGanoFq7hFWQx3q9pxTxpynsi8rf","1a-XDe_VrT2mufLAHvEMWuFLDZQJPBAg2","1urWR9-RiQr7SbKxSHg2a1gTxipa9pABj","1bFH9on5Cc9uD1wtN0VJbTlr8SvDm5qLc","1vqrJQwXo6MZRjnpe6v9ICuCldMozsMuv","1Bq2MU2UdeHy1aUMjZNEYocuNpT-8-Cwi","1yYXBK16anFMmgLbeI-I7JPZKEiCh1MoX","1aCaXMwDy0-6Hv9E2hi94pciPRELCxzy7","14CnM9_3lOVJ52mEcW3ibVHLHUn3VaXTk","1GFURxgpdWvC6mlL7HNnochtBQmp_w60h","1TxPcq0XZfccScDSa63MA2fVduYsqEnsH","1gdvaD-PhL5e7p42mEuOT1gQoWdh6tFsm","1wKimFm_z3Q9yA8on5WmcL_oT7kN7iNq3","1d_djMHt5mF8iWYpWFOB_2EpQHWGoMqLK","15WgZcwFTtnzcGa-e2tcnWsW8i4j9bS5Z","1eAXQ5phhhsiOnR4VRF7ocmx0X5mi1qKl","1P75hscSq0SFwgNbAy7q-KGYD_SEdoZOS","1FY3VVod8RKp5ZcCQWveubFD7U5dBd6_P","1h_mXDZvE75SYpCT_31pANA6IzKhInh_V"];
+const th=(id,w)=>'https://drive.google.com/thumbnail?id='+id+'&sz=w'+w;
+const dlu=id=>'https://drive.usercontent.google.com/download?id='+id+'&export=download';
+const grid=document.getElementById('grid'),more=document.getElementById('more');
+const PAGE=60;let shown=0;
+document.getElementById('count').textContent=IDS.length+' gambar';
+const pick=[0.08,0.22,0.36,0.5,0.64,0.78,0.86,0.92,0.97].map(f=>IDS[Math.floor(f*IDS.length)]);
+document.getElementById('collage').innerHTML=pick.map(id=>'<img src="'+th(id,500)+'" alt="" loading="eager">').join('');
+function add(){
+  const end=Math.min(shown+PAGE,IDS.length);let h='';
+  for(let i=shown;i<end;i++)h+='<button class="ph" type="button" data-i="'+i+'" aria-label="Buka gambar '+(i+1)+'"><img src="'+th(IDS[i],480)+'" alt="Gambar '+(i+1)+'" loading="lazy"></button>';
+  grid.insertAdjacentHTML('beforeend',h);shown=end;
+  more.parentNode.style.display=shown>=IDS.length?'none':'';
+  grid.querySelectorAll('.ph:not([data-b])').forEach(b=>{b.setAttribute('data-b','1');b.addEventListener('click',()=>open(+b.getAttribute('data-i')))});
+}
+more.addEventListener('click',add);
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<IDS.length)add()},{rootMargin:'600px'});io.observe(more)}
+add();
+const lb=document.getElementById('lb'),big=document.getElementById('big'),dl=document.getElementById('dl'),pos=document.getElementById('pos');
+let cur=0;
+function show(i){cur=(i+IDS.length)%IDS.length;big.src=th(IDS[cur],1600);big.alt='Gambar '+(cur+1);dl.href=dlu(IDS[cur]);pos.textContent=(cur+1)+' / '+IDS.length;
+  const n=new Image();n.src=th(IDS[(cur+1)%IDS.length],1600)}
+function open(i){show(i);lb.classList.add('on');document.body.style.overflow='hidden'}
+function close(){lb.classList.remove('on');document.body.style.overflow='';big.removeAttribute('src')}
+document.getElementById('x').addEventListener('click',close);
+document.getElementById('pv').addEventListener('click',()=>show(cur-1));
+document.getElementById('nx').addEventListener('click',()=>show(cur+1));
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=null;const st=document.getElementById('stage');
+st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+st.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));sx=null});
+}
+</script>
+</body>
+</html>
